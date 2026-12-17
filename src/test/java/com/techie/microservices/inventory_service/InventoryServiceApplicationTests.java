@@ -32,7 +32,6 @@ class InventoryServiceApplicationTests {
 		mySQLContainer.start();
 	}
 
-
 	@Test
 	void shouldReadInventory() {
 
